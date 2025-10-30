@@ -1,0 +1,13 @@
+{
+  "name": "agent-mcp-starter",
+  "private": true,
+  "workspaces": ["apps/*", "servers/*"],
+  "packageManager": "pnpm@9",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r --parallel dev",
+    "lint": "pnpm -r lint",
+    "start:agent": "pnpm --filter @starter/agent start",
+    "start:mcp": "pnpm --filter @starter/mcp-kanban start"
+  }
+}
